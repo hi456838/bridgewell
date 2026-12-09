@@ -16,11 +16,26 @@ header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:fle
 @media(max-width:690px){.hero,.topics,.volunteer .wrap,.contact{grid-template-columns:1fr}.hero{gap:1.5rem}.art{width:min(100%,17rem);margin:auto}.wrap{width:calc(100% - 2rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .resources>p{margin:1rem 0 1.5rem;max-width:42rem}.guide-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.6rem 1.2rem}.guide-list a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:48px;border-top:1px solid var(--line);padding:.65rem .2rem;font-weight:650}.guide-list span{font-size:.85rem;color:var(--body);font-weight:500}
+
+nav{row-gap:.45rem}
+.section-intro{max-width:39rem;margin:1rem 0 1.6rem}
+.workshop-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.2rem}
+.workshop-options article,.start{background:#e5f2e9;border-radius:.5rem;padding:1.2rem}
+.workshop-options p{margin:.4rem 0 .9rem}
+.workshop-options a,.resource-nav a{font-weight:700}
+.start{margin-bottom:1.25rem}
+.start p{margin:.25rem 0 0}
+.resource-nav{margin:0 0 1.7rem;gap:.5rem}
+.resource-nav a{padding:.45rem .8rem;border:1px solid var(--line);border-radius:2rem}
+.guide-group{margin:1.6rem 0;scroll-margin-top:1rem}
+.guide-group h3{margin-bottom:.6rem}
+.guide-list li{padding-bottom:.45rem}
+.guide-list li p{padding:0 .2rem}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="brand" href="./">Bridgewell Initiative</a><nav aria-label="Main navigation"><a href="#work">Our work</a><a href="#resources">Resources</a><a href="#volunteer">Volunteer</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="./">Bridgewell Initiative</a><nav aria-label="Main navigation"><a href="#work">Our work</a><a href="#resources">Resources</a><a href="#workshops">Workshops</a><a href="#volunteer">Volunteer</a><a href="#contact">Contact</a></nav></div></header>
 <main id="main">
 <section class="hero wrap" aria-labelledby="intro">
 <div><p class="kicker">Youth-led nonprofit · Toronto</p><h1 id="intro">Making money and health information easier to understand</h1><p>Bridgewell Initiative works to make financial and health literacy more accessible for youth, newcomers, and families facing barriers to information.</p><a class="button" href="#volunteer">Explore volunteering</a></div>
@@ -33,22 +48,51 @@ header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:fle
 </div></section>
 <section class="work resources wrap" id="resources" aria-labelledby="resources-heading">
 <h2 id="resources-heading">Guides for newcomers</h2>
-<p>Download practical guides to getting settled, finding healthcare, managing money, and getting help in Toronto.</p>
+<p>Explore 13 practical guides to getting settled, finding healthcare, and managing money in Toronto.</p>
+<div class="start"><h3>New to Toronto? Start here</h3><p>Begin with <a href="./resources/02-first-steps-in-canada.pdf">First Steps in Canada (PDF)</a>, or browse the topics below.</p></div>
+<nav class="resource-nav" aria-label="Guide topics"><a href="#settling">Getting settled</a><a href="#health">Healthcare</a><a href="#money">Money and benefits</a><a href="#housing">Housing and essentials</a></nav>
+<section class="guide-group" id="settling">
+<h3>Getting settled</h3>
 <ul class="guide-list">
-<li><a href="./resources/01-emergency-and-help-phone-numbers.pdf">Emergency and Help Phone Numbers <span>PDF</span></a></li>
-<li><a href="./resources/02-first-steps-in-canada.pdf">First Steps in Canada <span>PDF</span></a></li>
-<li><a href="./resources/03-getting-your-health-card-ohip.pdf">Getting Your Health Card OHIP <span>PDF</span></a></li>
-<li><a href="./resources/04-find-a-doctor-or-clinic.pdf">Find a Doctor or Clinic <span>PDF</span></a></li>
-<li><a href="./resources/05-where-to-go-when-you-are-sick.pdf">Where to Go When You Are Sick <span>PDF</span></a></li>
-<li><a href="./resources/06-health-care-without-a-health-card.pdf">Health Care Without a Health Card <span>PDF</span></a></li>
-<li><a href="./resources/07-medicine-and-dental-care.pdf">Medicine and Dental Care <span>PDF</span></a></li>
-<li><a href="./resources/08-mental-health-support.pdf">Mental Health Support <span>PDF</span></a></li>
-<li><a href="./resources/09-taxes-and-government-benefits.pdf">Taxes and Government Benefits <span>PDF</span></a></li>
-<li><a href="./resources/10-banking-budgeting-and-avoiding-scams.pdf">Banking Budgeting and Avoiding Scams <span>PDF</span></a></li>
-<li><a href="./resources/11-help-with-food-rent-and-bills.pdf">Help with Food Rent and Bills <span>PDF</span></a></li>
-<li><a href="./resources/12-housing-and-legal-help.pdf">Housing and Legal Help <span>PDF</span></a></li>
-<li><a href="./resources/13-where-newcomers-can-get-help.pdf">Where Newcomers Can Get Help <span>PDF</span></a></li>
+<li><a href="./resources/02-first-steps-in-canada.pdf">First Steps in Canada <span>PDF</span></a><p>A checklist of paperwork and essentials for getting settled.</p></li>
+<li><a href="./resources/13-where-newcomers-can-get-help.pdf">Where Newcomers Can Get Help <span>PDF</span></a><p>Settlement agencies, libraries, and other local services.</p></li>
+<li><a href="./resources/01-emergency-and-help-phone-numbers.pdf">Emergency and Help Phone Numbers <span>PDF</span></a><p>Key numbers for emergencies and local support.</p></li>
 </ul>
+</section>
+<section class="guide-group" id="health">
+<h3>Healthcare</h3>
+<ul class="guide-list">
+<li><a href="./resources/03-getting-your-health-card-ohip.pdf">Getting Your Health Card (OHIP) <span>PDF</span></a><p>What to know before applying for an Ontario health card.</p></li>
+<li><a href="./resources/04-find-a-doctor-or-clinic.pdf">Find a Doctor or Clinic <span>PDF</span></a><p>Ways to find a family doctor or clinic.</p></li>
+<li><a href="./resources/05-where-to-go-when-you-are-sick.pdf">Where to Go When You Are Sick <span>PDF</span></a><p>Options for routine, urgent, and emergency care.</p></li>
+<li><a href="./resources/06-health-care-without-a-health-card.pdf">Health Care Without a Health Card <span>PDF</span></a><p>Where to look for care without an Ontario health card.</p></li>
+<li><a href="./resources/07-medicine-and-dental-care.pdf">Medicine and Dental Care <span>PDF</span></a><p>Options for help with prescriptions and dental care.</p></li>
+<li><a href="./resources/08-mental-health-support.pdf">Mental Health Support <span>PDF</span></a><p>Where to look for mental health and crisis support.</p></li>
+</ul>
+</section>
+<section class="guide-group" id="money">
+<h3>Money and benefits</h3>
+<ul class="guide-list">
+<li><a href="./resources/09-taxes-and-government-benefits.pdf">Taxes and Government Benefits <span>PDF</span></a><p>An overview of filing taxes and finding benefits.</p></li>
+<li><a href="./resources/10-banking-budgeting-and-avoiding-scams.pdf">Banking, Budgeting, and Avoiding Scams <span>PDF</span></a><p>Banking basics, budgeting, and how to spot common scams.</p></li>
+</ul>
+</section>
+<section class="guide-group" id="housing">
+<h3>Housing and essentials</h3>
+<ul class="guide-list">
+<li><a href="./resources/11-help-with-food-rent-and-bills.pdf">Help with Food, Rent, and Bills <span>PDF</span></a><p>Where to look for help with groceries, rent, and bills.</p></li>
+<li><a href="./resources/12-housing-and-legal-help.pdf">Housing and Legal Help <span>PDF</span></a><p>Where to find housing support and legal help.</p></li>
+</ul>
+</section>
+<p>Spotted an outdated detail or have a suggestion? <a href="mailto:bridgewell.initiative@gmail.com?subject=Bridgewell%20guide%20feedback">Send guide feedback</a>.</p>
+</section>
+<section class="work wrap" id="workshops" aria-labelledby="workshops-heading">
+<h2 id="workshops-heading">Workshops for kids</h2>
+<p class="section-intro">Bridgewell is planning workshops at a Toronto community centre to help kids build confidence with everyday money and health topics.</p>
+<div class="workshop-options">
+<article><h3>For parents and caregivers</h3><p>Email us to ask about upcoming sessions, age ranges, accessibility, and how to register.</p><a href="mailto:bridgewell.initiative@gmail.com?subject=Kids%20workshop%20enquiry">Ask about a workshop</a></article>
+<article><h3>For community partners</h3><p>Work with a school, library, or community centre? Tell us about the children you serve and the topics that would be useful for them.</p><a href="mailto:bridgewell.initiative@gmail.com?subject=Host%20a%20Bridgewell%20workshop">Enquire about hosting</a></article>
+</div>
 </section>
 <section class="volunteer" id="volunteer"><div class="wrap"><h2>Volunteer with Bridgewell</h2><div><h3>Online Resource Creator</h3><p>Help shape accessible educational materials about financial and health literacy. View the role and apply through VolunteerConnector.</p><a class="button" href="https://www.volunteerconnector.org/toronto/bridgewell-initiative/online-resource-creator">Apply on VolunteerConnector</a></div></div></section>
 <section class="contact wrap" id="contact"><h2>Get in touch</h2><div><p>Interested in working with Bridgewell or have a question about the initiative?</p><a href="mailto:bridgewell.initiative@gmail.com">bridgewell.initiative@gmail.com</a></div></section>
